@@ -1,0 +1,36 @@
+# ---- 系统 / 编辑器 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# ---- 环境与密钥 ----
+.env
+.env.*
+*.pem
+*.key
+
+# ---- Node ----
+node_modules/
+dist/
+build/
+npm-debug.log*
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# ---- C / C++ 编译产物 ----
+*.exe
+*.o
+*.obj
+*.out
+a.out
+
+# ---- 临时文件 ----
+*.tmp
+*.log
